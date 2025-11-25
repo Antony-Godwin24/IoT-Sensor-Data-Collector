@@ -1,0 +1,60 @@
+.alerts-container {
+    margin-bottom: 24px;
+}
+
+.alerts-title {
+    color: var(--danger);
+    font-size: 18px;
+    font-weight: 700;
+    margin-bottom: 16px;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.alert {
+    animation: alertSlide 0.5s ease;
+}
+
+@keyframes alertSlide {
+    from {
+        transform: translateX(-20px);
+        opacity: 0;
+    }
+
+    to {
+        transform: translateX(0);
+        opacity: 1;
+    }
+}
+
+.alert-icon {
+    font-size: 24px;
+    animation: alertPulse 2s infinite;
+}
+
+@keyframes alertPulse {
+
+    0%,
+    100% {
+        transform: scale(1);
+    }
+
+    50% {
+        transform: scale(1.2);
+    }
+}
+
+.alert-content {
+    flex: 1;
+}
+
+.alert-message {
+    font-weight: 600;
+    margin-bottom: 4px;
+}
+
+.alert-time {
+    font-size: 12px;
+    opacity: 0.8;
+}

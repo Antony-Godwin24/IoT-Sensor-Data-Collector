@@ -1,0 +1,36 @@
+.admin-container {
+    max-width: 1400px;
+    margin: 0 auto;
+    padding: 32px 24px;
+}
+
+.admin-header {
+    margin-bottom: 32px;
+}
+
+.admin-header h1 {
+    font-size: 36px;
+    font-weight: 700;
+    margin-bottom: 8px;
+}
+
+.admin-header p {
+    color: var(--text-secondary);
+    font-size: 16px;
+}
+
+.admin-section {
+    margin-bottom: 32px;
+    padding: 24px;
+}
+
+.admin-section h2 {
+    font-size: 24px;
+    margin-bottom: 20px;
+}
+
+.alerts-list {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}

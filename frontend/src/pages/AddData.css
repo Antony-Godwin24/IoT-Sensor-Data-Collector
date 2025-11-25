@@ -1,0 +1,81 @@
+.add-data-container {
+    max-width: 800px;
+    margin: 0 auto;
+    padding: 32px 24px;
+}
+
+.add-data-card {
+    margin-bottom: 24px;
+}
+
+.add-data-header {
+    text-align: center;
+    margin-bottom: 32px;
+}
+
+.add-data-header h1 {
+    font-size: 32px;
+    font-weight: 700;
+    margin-bottom: 8px;
+}
+
+.add-data-header p {
+    color: var(--text-secondary);
+    font-size: 14px;
+}
+
+.add-data-form {
+    max-width: 500px;
+    margin: 0 auto;
+}
+
+.add-data-submit {
+    width: 100%;
+    margin-top: 8px;
+    font-size: 16px;
+    padding: 14px;
+}
+
+.threshold-info {
+    margin-top: 32px;
+    padding: 24px;
+}
+
+.threshold-info h3 {
+    font-size: 20px;
+    margin-bottom: 20px;
+    text-align: center;
+}
+
+.threshold-grid {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+}
+
+.threshold-item {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 12px;
+    background: rgba(15, 23, 42, 0.4);
+    border-radius: 8px;
+}
+
+.threshold-type {
+    font-weight: 600;
+    font-size: 16px;
+}
+
+.threshold-values {
+    display: flex;
+    gap: 8px;
+}
+
+@media (max-width: 768px) {
+    .threshold-item {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 8px;
+    }
+}
